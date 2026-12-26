@@ -1,0 +1,12 @@
+movie_id,title,director,year,genres,avg_rating,num_ratings
+1,Valid One,Dir A,2000,Drama,4.0,100
+2,Too Few Fields,Dir B,2001,Drama,4.0
+abc,Bad Id,Dir C,2002,Drama,4.0,100
+1,Duplicate Id,Dir D,2003,Drama,4.0,100
+4,,Dir E,2004,Drama,4.0,100
+5,Bad Year,Dir F,twenty,Drama,4.0,100
+6,No Genres,Dir G,2006,,4.0,100
+7,Rating Too High,Dir H,2007,Drama,9.9,100
+8,Negative Count,Dir I,2008,Drama,4.0,-3
+
+9,Valid Two,Dir J,2009,Comedy;Drama,3.5,50
